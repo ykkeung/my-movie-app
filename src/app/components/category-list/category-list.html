@@ -1,0 +1,11 @@
+
+<h2>Categories</h2>
+<ul>
+    @for (item of categories; track item.id){
+        <li>{{item.name}}</li> 
+    }
+</ul>
+
+<!-- <ul>
+     <li *ngFor="let c of categories">{{ c.name }}</li>
+</ul> -->

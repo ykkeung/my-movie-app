@@ -1,0 +1,12 @@
+<h2>Products</h2>
+    <ul>
+    @for (product of products; track product.id) {
+        <li>{{ product.name }} - ${{ product.price }}</li>
+    }
+    </ul>
+
+    <!-- <ul>
+        <li *ngFor="let product of products">
+            {{ product.name }} - ${{ product.price }}
+        </li>
+    </ul> -->
